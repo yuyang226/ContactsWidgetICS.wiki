@@ -1,6 +1,8 @@
 # Introduction
 This document will walk you through how to use this contacts widget.
 
+Please note this tutorial is using the **Stock** Android OS for demonstrating how to use this widget. Vendor customized UI like Samsung TouchWiz or HTC SenseUI might be a little different.
+
 # Installation
 Grab either the [Free Version](https://play.google.com/store/apps/details?id=com.gmail.yuyang226.contactswidget) or the [Paid Version](https://play.google.com/store/apps/details?id=com.gmail.yuyang226.contactswidget.pro) from the Google Play Store.
 
@@ -34,6 +36,14 @@ After finishing the previous step, now it is time to enjoy the widget by adding 
   a. **Times Contacted**, the most frequently contacted appear at the top; 
   b. **Last Time Contacted**, the most recently contacted appear at the top; 
   c. **Display Name**
-7. Finally click the **OK* button
+7. Finally click the **OK** button
 
 ![Widgets on Homescreen](http://farm9.staticflickr.com/8202/8228717123_ed825d89df_z.jpg)
+
+* Adding the Widget to the Lockscreen
+TODO
+
+* Using the Widget
+After putting the widget on your homescreen or lockscreen. You can long press the widget to change the size to best suit your needs. Clicking on any contact will open the **Quick Contacts Dialog** as illustrated below. Then you can start making phone call or send text messages right from the homescreen or lockscreen of your Android devices.
+
+![Quick Contact Dialog](http://farm9.staticflickr.com/8341/8228738691_95db566bc2_z.jpg)

@@ -40,10 +40,14 @@ After finishing the previous step, now it is time to enjoy the widget by adding 
 
 ![Widgets on Homescreen](http://farm9.staticflickr.com/8202/8228717123_ed825d89df_z.jpg)
 
-* Adding the Widget to the Lockscreen
+***
+
+# Adding the Widget to the Lockscreen
 TODO
 
-* Using the Widget
+***
+
+# Using the Widget
 After putting the widget on your homescreen or lockscreen. You can long press the widget to change the size to best suit your needs. Clicking on any contact will open the **Quick Contacts Dialog** as illustrated below. Then you can start making phone call or send text messages right from the homescreen or lockscreen of your Android devices.
 
 ![Quick Contact Dialog](http://farm9.staticflickr.com/8341/8228738691_95db566bc2_z.jpg)

@@ -4,3 +4,36 @@ This document will walk you through how to use this contacts widget.
 # Installation
 Grab either the [Free Version](https://play.google.com/store/apps/details?id=com.gmail.yuyang226.contactswidget) or the [Paid Version](https://play.google.com/store/apps/details?id=com.gmail.yuyang226.contactswidget.pro) from the Google Play Store.
 
+# Star Your Favourite Contacts
+Before start using this widget, you should first putting your contacts into different groups. It is highly recommended to **star your favourite contacts**.
+
+To do so, open the contact detail page of your contact in the People app. Then tab the Star button at the top right corner, which would star your contact.
+
+![Star contacts in the People app](http://farm9.staticflickr.com/8338/8229783676_d0a1ec1879_z.jpg)
+
+Alternatively you can create customized contact group, and put your contacts into different groups. For instance, creating a group for close Friends and Coworkers respectively. You can do this by choosing Edit from the menu and choose a Group in the Group Name field.
+
+![Selecting Group in the People app](http://farm9.staticflickr.com/8065/8229783508_9920b9073d_z.jpg)
+***
+# Adding Widget to the Home Screen
+After finishing the previous step, now it is time to enjoy the widget by adding it to your home screen.
+
+1. Open the App Drawer
+2. Change to the WIDGETS tab on the top of the app drawer
+3. Swipe left until you find the widgets with names start with "Contacts Widget" as illustrated below.
+![Widgets Selection App Drawer](http://farm9.staticflickr.com/8481/8229782262_6da1a3b410_z.jpg)
+4. Choose a place on your homescreen for where your widget will be placed.
+5. The Configuration dialog will be launched like below:
+![Config Dialog](http://farm9.staticflickr.com/8346/8228738749_e3ceb2767e_z.jpg)
+6. Make configurations for the following fields:
+* In the **Group** dropdown list, choose a valid group you intend to put on your homescreen. The default is the "Starred in Android".
+* **Show Contact Name**: Only valid for Stack view, and you can choose whether to show contact's name. Please be aware that you would have to make sure all your contacts of the group have a valid pictures.
+* **Loop Through Contacts**: Only valid for Stack view, and this is disabled by default.
+* **Show High Resolution Pictures**: The widget will try to use the high resolution pictures for your contacts if availalbe. For this option, please double check your contacts have high resolution pictures via the People app.
+* **Sorting**: You can choose how your contacts will be sorted in the widget:
+  a. **Times Contacted**, the most frequently contacted appear at the top; 
+  b. **Last Time Contacted**, the most recently contacted appear at the top; 
+  c. **Display Name**
+7. Finally click the **OK* button
+
+![Widgets on Homescreen](http://farm9.staticflickr.com/8202/8228717123_ed825d89df_z.jpg)

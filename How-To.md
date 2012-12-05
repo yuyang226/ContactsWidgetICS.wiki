@@ -26,7 +26,7 @@ After finishing the previous step, now it is time to enjoy the widget by adding 
 ![Widgets Selection App Drawer](http://farm9.staticflickr.com/8481/8229782262_6da1a3b410_z.jpg)
 4. Choose a place on your homescreen for where your widget will be placed.
 5. The Configuration dialog will be launched like below:
-![Config Dialog](http://farm9.staticflickr.com/8346/8228738749_e3ceb2767e_z.jpg)
+![Config Dialog](http://farm9.staticflickr.com/8346/8228738749_2a0db611e1_z.jpg)
 6. Make configurations for the following fields:
 * In the **Group** dropdown list, choose a valid group you intend to put on your homescreen. The default is the "Starred in Android".
 * **Show Contact Name**: Only valid for Stack view, and you can choose whether to show contact's name. Please be aware that you would have to make sure all your contacts of the group have a valid pictures.
@@ -50,4 +50,4 @@ TODO
 # Using the Widget
 After putting the widget on your homescreen or lockscreen. You can long press the widget to change the size to best suit your needs. Clicking on any contact will open the **Quick Contacts Dialog** as illustrated below. Then you can start making phone call or send text messages right from the homescreen or lockscreen of your Android devices.
 
-![Quick Contact Dialog](http://farm9.staticflickr.com/8341/8228738691_95db566bc2_z.jpg)
+![Quick Contact Dialog](http://farm9.staticflickr.com/8341/8228738691_2ecb4928d0_z.jpg)

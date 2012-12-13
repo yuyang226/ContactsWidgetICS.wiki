@@ -9,6 +9,8 @@ Grab either the [Free Version](https://play.google.com/store/apps/details?id=com
 # Star Your Favourite Contacts
 Before start using this widget, you should first putting your contacts into different groups. It is highly recommended to **star your favourite contacts**.
 
+Please make sure your contacts are added to your Google Account, otherwise the widget might not be able to load your contacts properly.
+
 To do so, open the contact detail page of your contact in the People app. Then tab the Star button at the top right corner, which would star your contact.
 
 ![Star contacts in the People app](http://farm9.staticflickr.com/8338/8229783676_d0a1ec1879_z.jpg)

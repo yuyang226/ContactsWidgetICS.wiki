@@ -25,10 +25,10 @@ After finishing the previous step, now it is time to enjoy the widget by adding 
 1. Open the App Drawer
 2. Change to the WIDGETS tab on the top of the app drawer
 3. Swipe left until you find the widgets with names start with "Contacts Widget" as illustrated below.
-![Widgets Selection App Drawer](http://farm9.staticflickr.com/8481/8229782262_6da1a3b410_z.jpg)
+![Widgets Selection App Drawer](http://farm9.staticflickr.com/8077/8325888948_757f1d02ce_z.jpg)
 4. Choose a place on your homescreen for where your widget will be placed.
 5. The Configuration dialog will be launched like below:
-![Config Dialog](http://farm9.staticflickr.com/8346/8228738749_2a0db611e1_z.jpg)
+![Config Dialog](http://farm9.staticflickr.com/8211/8325888650_0225ccd304_z.jpg)
 6. Make configurations for the following fields:
 * In the **Group** dropdown list, choose a valid group you intend to put on your homescreen. The default is the "Starred in Android".
 * **Show Contact Name**: Only valid for Stack view, and you can choose whether to show contact's name. Please be aware that you would have to make sure all your contacts of the group have a valid pictures.
@@ -45,7 +45,11 @@ After finishing the previous step, now it is time to enjoy the widget by adding 
 ***
 
 # Adding the Widget to the Lockscreen
-TODO
+1. Go to the lockscreen mode of your phone
+2. Swipe left and find an empty space for the widget
+3. Click on the big + icon at the centre of the screen, and find the widget names start with "Contacts Widget" like below.
+![Widgets on Lockscreen](http://farm9.staticflickr.com/8491/8324831947_af7c7a650c_z.jpg)
+4. Choose one widget and do the same as you did for your homescreen widgets.
 
 ***
 

@@ -6,7 +6,7 @@ Please note this tutorial is using the **Stock** Android OS for demonstrating ho
 # Installation
 Grab either the [Free Version](https://play.google.com/store/apps/details?id=com.gmail.yuyang226.contactswidget) or the [Paid Version](https://play.google.com/store/apps/details?id=com.gmail.yuyang226.contactswidget.pro) from the Google Play Store.
 
-# Star Your Favourite Contacts
+# Star Your Favourite Contacts (Optional)
 Before start using this widget, you should first putting your contacts into different groups. It is highly recommended to **star your favourite contacts**.
 
 Please make sure your contacts are added to your Google Account, otherwise the widget might not be able to load your contacts properly.

@@ -30,10 +30,11 @@ After finishing the previous step, now it is time to enjoy the widget by adding 
 ![Widgets Selection App Drawer](http://farm9.staticflickr.com/8077/8325888948_754488818b_z.jpg)
 4. Choose a place on your homescreen for where your widget will be placed.
 5. The Configuration dialog will be launched:
-![Config Dialog](http://farm9.staticflickr.com/8071/8333692368_6ab425dce1_z.jpg)
+![Config Dialog](http://farm9.staticflickr.com/8071/8333692368_28cbe7e5f4_z.jpg)
 6. Make configurations for the following fields:
 * In the **Group** dropdown list, choose a valid group you intend to put on your homescreen. The default is the "Starred in Android".
 * **Show Contact Name**: Only valid for Stack view, and you can choose whether to show contact's name. Please be aware that you would have to make sure all your contacts of the group have a valid pictures.
+* **Over Contact Icon**: Show the contact name on top of the icons instead of below the icons.
 * **Loop Through Contacts**: Only valid for Stack view, and this is disabled by default.
 * **Show High Resolution Pictures**: The widget will try to use the high resolution pictures for your contacts if available. For this option, please double check your contacts have high resolution pictures via the People app.
 * **People App Shortcut**: Whether to show the shortcut to the People application.

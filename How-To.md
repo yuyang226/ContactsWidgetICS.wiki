@@ -34,11 +34,12 @@ After finishing the previous step, now it is time to enjoy the widget by adding 
 6. Make configurations for the following fields:
 * In the **Group** dropdown list, choose a valid group you intend to put on your homescreen. The default is the "Starred in Android".
 * **Show Contact Name**: Only valid for Stack view, and you can choose whether to show contact's name. Please be aware that you would have to make sure all your contacts of the group have a valid pictures.
-* **Over Contact Icon**: Show the contact name on top of the icons instead of below the icons.
+    * **Over Contact Icon**: Show the contact name on top of the icons instead of below the icons.
 * **Loop Through Contacts**: Only valid for Stack view, and this is disabled by default.
 * **Show High Resolution Pictures**: The widget will try to use the high resolution pictures for your contacts if available. For this option, please double check your contacts have high resolution pictures via the People app.
 * **People App Shortcut**: Whether to show the shortcut to the People application.
 * **Direct Dial**: Whether to show the dialer button for directly calling contacts.
+    * **Show Phone Number**: Whether to show the phone number
 * **Sorting**: You can choose how your contacts will be sorted in the widget:
   a. **Times Contacted**, the most frequently contacted appear at the top; 
   b. **Last Time Contacted**, the most recently contacted appear at the top; 

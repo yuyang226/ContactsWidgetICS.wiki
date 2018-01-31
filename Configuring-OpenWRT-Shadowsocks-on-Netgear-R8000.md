@@ -23,7 +23,16 @@ This instruction will walk you through how to setup Shadowsocks on a OpenWRT run
 2. Opkg might fail to install from Github remotely. You can download to your computer and then scp to your router using command like 'scp luci-app-shadowsocks_1.9.0-1_all.ipk root@192.168.1.1:/tmp/'
 3. Refresh your router admin page and you should now find Shadowsocks under Services tab.
 ## Configuring Shadowsocks
-Follow your VPN provider's instruction to setup everything
+Follow your VPN provider's instruction to setup everything. You might have to setup UDP replay for the Transparent Proxy. Probably no need for Port Forwarding, but do check with your vendor's instruction first.
+
+In case you found UDP replay complaining about missing iptables-mod-tproxy, then please manually install from OpenWRT site. In this case, it is http://archive.openwrt.org/chaos_calmer/15.05.1/bcm53xx/generic/packages/base/iptables-mod-tproxy_1.4.21-1_bcm53xx.ipk
+## Start Stop Shadowsocks
+In case you want to control the Shadowsocks, you can go to System->Startup to find Shadowsocks. Please note disable it wont necessarily stop it. You do still need to click the Stop button.
+
 ## Install ChinaDNS and DNSForwarder
-Please do this if you experience DNS poisoning.
+By now, you should already got Shadowsocks running which could be verified on the Services->Shadowsocks page. Please do check the System log and see if any errors.
+
+However you might still experience DNS poisoning, and the typical symptom is you still can not surf google.com or youtube.com however you can access play.google.com which is not poisoned at the time of writing this blog.
+
+In this case, please do the followings
 1. Follow this instruction to install and configure https://github.com/aa65535/openwrt-chinadns/wiki/Use-DNS-Forwarder

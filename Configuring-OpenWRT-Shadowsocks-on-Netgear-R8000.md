@@ -23,3 +23,7 @@ This instruction will walk you through how to setup Shadowsocks on a OpenWRT run
 2. Opkg might fail to install from Github remotely. You can download to your computer and then scp to your router using command like 'scp luci-app-shadowsocks_1.9.0-1_all.ipk root@192.168.1.1:/tmp/'
 3. Refresh your router admin page and you should now find Shadowsocks under Services tab.
 ## Configuring Shadowsocks
+Follow your VPN provider's instruction to setup everything
+## Install ChinaDNS and DNSForwarder
+Please do this if you experience DNS poisoning.
+1. Follow this instruction to install and configure https://github.com/aa65535/openwrt-chinadns/wiki/Use-DNS-Forwarder

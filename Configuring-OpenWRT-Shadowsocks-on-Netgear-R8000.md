@@ -35,4 +35,4 @@ By now, you should already got Shadowsocks running which could be verified on th
 However you might still experience DNS poisoning, and the typical symptom is you still can not surf google.com or youtube.com however you can access play.google.com which is not poisoned at the time of writing this blog.
 
 In this case, please do the followings
-1. Follow this instruction to install and configure https://github.com/aa65535/openwrt-chinadns/wiki/Use-DNS-Forwarder
+1. Follow this instruction to install and configure https://github.com/aa65535/openwrt-chinadns/wiki/Use-DNS-Forwarder. You might find VI is preferred for this configuration.

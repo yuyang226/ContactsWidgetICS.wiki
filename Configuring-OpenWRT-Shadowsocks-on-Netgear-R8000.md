@@ -36,3 +36,15 @@ However you might still experience DNS poisoning, and the typical symptom is you
 
 In this case, please do the followings
 1. Follow this instruction to install and configure https://github.com/aa65535/openwrt-chinadns/wiki/Use-DNS-Forwarder. You might find VI is preferred for this configuration.
+
+## Fix Google Home/Chromecast issue
+Even the above settings would allow most of your devices working properly, but you might find your Google Home and Chromecast devices still not working. This is because they are hardcoded to Google's own DNS service(8.8.8.8) which completely broken in China. 
+
+### ss-tunnel to create local dns, (optional: use pdnsd to convert the dns traffic to tcp only)
+https://cokebar.info/archives/962
+
+### use dnsmasq-full + ipset to redirect the dns request
+https://hong.im/2014/07/08/use-ipset-with-shadowsocks-on-openwrt/
+
+### google home/chromecast default dns issue:
+https://gist.github.com/willwhui/28e8896b6e4560f1cf0d32a5acf501f3

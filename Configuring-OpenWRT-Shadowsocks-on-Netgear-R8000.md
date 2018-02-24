@@ -13,6 +13,8 @@ This instruction will walk you through how to setup Shadowsocks on a OpenWRT run
 1. Login to router via SSH as the root user. On Windows you can use Putty.
 2. Run 'opkg update' to ensure downloading the latest packages manifest.
 3. For now, it is probably using the regular HTTP protocol which is fine.
+## Config Software Source
+Follow this page to add source : http://openwrt-dist.sourceforge.net/
 ## Installing Shadowsocks
 1. Heading to the official Github page(https://github.com/shadowsocks/openwrt-shadowsocks) and find the latest stable version. In this case, I am using v3.1.3.
 2. in the Router CLI mode, try to remote install the shadowsocks library. Remember to change the protocol from https to http and remove the extra ';'. For example, 

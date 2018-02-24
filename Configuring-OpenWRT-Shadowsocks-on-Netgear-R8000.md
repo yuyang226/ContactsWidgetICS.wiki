@@ -27,7 +27,7 @@ Follow this page to add source : http://openwrt-dist.sourceforge.net/
 ## Configuring Shadowsocks
 Follow your VPN provider's instruction to setup everything. You might have to setup UDP replay for the Transparent Proxy. Probably no need for Port Forwarding, but do check with your vendor's instruction first.
 
-In case you found UDP replay complaining about missing iptables-mod-tproxy, then please manually install from OpenWRT site. In this case, it is http://archive.openwrt.org/chaos_calmer/15.05.1/bcm53xx/generic/packages/base/iptables-mod-tproxy_1.4.21-1_bcm53xx.ipk
+In case you found UDP replay complaining about missing iptables-mod-tproxy or ip, then please manually install from OpenWRT site. In this case, it is http://archive.openwrt.org/chaos_calmer/15.05.1/bcm53xx/generic/packages/base/iptables-mod-tproxy_1.4.21-1_bcm53xx.ipk and please install both
 ## Start Stop Shadowsocks
 In case you want to control the Shadowsocks, you can go to System->Startup to find Shadowsocks. Please note disable it wont necessarily stop it. You do still need to click the Stop button.
 
